@@ -1,0 +1,15 @@
+include: package:flutter_lints/flutter.yaml
+analyzer:
+  errors:
+    # Material is moving to package:material_ui; third-party packages
+    # (fl_chart etc.) still use package:flutter/material.dart, so the app does
+    # too until the ecosystem migrates.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+linter:
+  rules:
+    use_build_context_synchronously: false
